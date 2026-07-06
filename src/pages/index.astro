@@ -1,5 +1,5 @@
 ---
-
+const pageTitle = "Home Page"
 ---
 
 <html lang="en">
@@ -9,14 +9,20 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>UI Design, HTML, & CSS Blog</title>
+		<title>{pageTitle}</title>
 	</head>
 	<body>
-		<a href="/">Home</a>
-        <a href="/about/">About</a>
-		<a href="/blog">Blog</a>
+		<header>
+			<nav>
+				<li><a href="/">Home</a></li>
+				<li><a href="/about/">About</a></li>
+				<li><a href="/blog">Blog</a></li>
+			</nav>
+		</header>
 
-		<h1>Bridgette's Blog</h1>
-		<p>Welcome</p>
+		<main>
+			<h1>{pageTitle}</h1>
+			<p>Welcome</p>
+		</main>
 	</body>
 </html>
